@@ -223,3 +223,15 @@ telegram-scrapper/
 
 MIT © [Hesam Hadadi](https://github.com/hesamhadadi)
 
+
+## Test message parsing offline
+
+Run `node --test test/message.test.js` from the repository root with Node.js 18+
+without installing packages or signing in. The tests use the same
+[parser](src/message.js) as the client.
+
+The [synthetic input](test/message.json) represents a photo message with zero
+views and two reactions. The test converts the photo ID to a BigInt before
+parsing and checks that the exported string preserves every digit. It also
+checks UTC conversion, formatting entities, missing fields and poll labels.
+No messages are fetched and no photos are downloaded.

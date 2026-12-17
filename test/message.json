@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "date": 1704067200,
+  "message": "Demo",
+  "views": 0,
+  "entities": [{ "className": "MessageEntityBold", "offset": 0, "length": 4 }],
+  "reactions": { "results": [{ "reaction": { "emoticon": "👍" }, "count": 2 }] },
+  "media": { "className": "MessageMediaPhoto", "photo": { "id": "9007199254740993" } }
+}

@@ -1,64 +1,53 @@
 {
   "meta": {
-    "scrapedAt": "2026-03-11T10:00:00.000Z",
-    "target": "@example_channel",
-    "totalFetched": 3,
-    "options": {
-      "limit": 100,
-      "includeMedia": false,
-      "offsetDate": null,
-      "minId": null
-    }
+    "scrapedAt": "2024-01-02T00:00:00.000Z",
+    "target": "@synthetic.invalid",
+    "totalMessages": 1,
+    "totalPhotos": 1,
+    "downloadedPhotos": 0,
+    "failedPhotos": 0
   },
   "channel": {
-    "id": "1234567890",
-    "title": "Example Channel",
-    "username": "example_channel",
+    "id": "0",
+    "title": "Synthetic demo",
+    "username": null,
     "type": "Channel",
-    "participantsCount": 15000,
+    "participantsCount": null,
     "verified": false,
     "restricted": false,
     "scam": false,
     "fake": false,
-    "about": "This is an example channel",
-    "date": "2020-01-01T00:00:00.000Z"
+    "about": null,
+    "date": null
   },
   "messages": [
     {
-      "id": 1001,
-      "date": "2026-03-11T09:55:00.000Z",
-      "type": "Message",
-      "from": { "type": "channel", "id": "1234567890" },
-      "text": "سلام به همه! این یک پیام تستی است.",
-      "views": 4200,
-      "forwards": 38,
-      "replies": 12,
+      "id": 1,
+      "date": "2024-01-01T00:00:00.000Z",
+      "text": "Demo",
+      "views": 0,
+      "forwards": null,
+      "replies": null,
+      "editDate": null,
+      "hasPhoto": true,
+      "photo": null,
+      "media": {
+        "type": "photo",
+        "photoId": "9007199254740993"
+      },
+      "entities": [
+        {
+          "type": "MessageEntityBold",
+          "offset": 0,
+          "length": 4
+        }
+      ],
       "reactions": [
-        { "emoji": "👍", "count": 120 },
-        { "emoji": "❤️", "count": 85 }
+        {
+          "emoji": "👍",
+          "count": 2
+        }
       ]
-    },
-    {
-      "id": 1000,
-      "date": "2026-03-11T08:00:00.000Z",
-      "type": "Message",
-      "text": "خبر مهم: ...",
-      "views": 8900,
-      "forwards": 210,
-      "replies": 45,
-      "reactions": [
-        { "emoji": "🔥", "count": 300 }
-      ]
-    },
-    {
-      "id": 999,
-      "date": "2026-03-10T20:30:00.000Z",
-      "type": "Message",
-      "text": "محتوای روز",
-      "views": 5100,
-      "forwards": 67,
-      "replies": 22,
-      "reactions": []
     }
   ]
 }
